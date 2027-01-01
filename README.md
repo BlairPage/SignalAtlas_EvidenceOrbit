@@ -37,7 +37,7 @@ The game is a public-source educational simulation. It is **not a live NSA, CIA,
 4. Use **Settings → Pages → Deploy from a branch → main → /(root)**, or select **GitHub Actions** and use the included workflow.
 5. Open the Pages URL displayed after a successful deploy.
 
-The expected URL for that example under your GitHub handle is `https://blairyfairy.github.io/SignalAtlas-EvidenceOrbit/`, not a published URL until GitHub deploys it.
+The expected URL for that example under your GitHub handle is `https://blairpage.github.io/SignalAtlas-EvidenceOrbit/`, not a published URL until GitHub deploys it.
 
 ## File layout
 
